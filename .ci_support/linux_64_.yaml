@@ -28,6 +28,8 @@ lz4_c:
 - '1.11'
 nettle:
 - '3.10'
+openssl:
+- '3.5'
 p11_kit:
 - '0.26'
 target_platform:
