@@ -3,7 +3,7 @@
 
 package:
   name: {{ name|lower }}
-  version: {{ version }}
+  version: "{{ version }}"
 
 source:
   # OpenConnect source. Favor https source over ftp so as to let conda-forge bot pick up updates.
@@ -33,13 +33,13 @@ requirements:
     - {{ compiler('c') }}
     - {{ stdlib("c") }}
     - libtool
-    - pkg-config
+    - pkgconf
     - make
     - gnuconfig  # [unix]
     - gettext
   host:
     - gettext
-    - gnutls >=3.6.13
+    - gnutls
     - libxml2-devel
     - stoken
     - zlib
