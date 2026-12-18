@@ -23,9 +23,6 @@ source:
 build:
   number: 0
   skip: true  # [win]
-  # Keep host env on pinned openssl (via krb5) so glib's `python *` doesn't solve to python 2.0-0
-  ignore_run_exports:
-    - openssl
   missing_dso_whitelist:
     - /System/Library/Frameworks/PCSC.framework/**    # [osx]
   skip_compile_pyc:
