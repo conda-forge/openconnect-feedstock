@@ -15,7 +15,7 @@ channel_targets:
 docker_image:
 - quay.io/condaforge/linux-anvil-x86_64:alma10
 gettext:
-- '0.25'
+- '1'
 gnutls:
 - '3.8'
 krb5:
