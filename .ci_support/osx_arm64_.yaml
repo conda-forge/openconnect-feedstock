@@ -13,7 +13,7 @@ channel_sources:
 channel_targets:
 - conda-forge main
 gettext:
-- '0.25'
+- '1'
 gnutls:
 - '3.8'
 krb5:
